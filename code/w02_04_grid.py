@@ -43,6 +43,6 @@ for i in range(3):
         new[i*h:i*h+h,j*w:j*w+w] =part
 
 save_image(os.path.join(path,"grid_back.png"),new)
-print(np.array_equal(img,new))
+print("拼回来和原图一致吗:",np.array_equal(img,new))
 
 
